@@ -29,12 +29,12 @@
 
 **Claude Code:**
 ```
-/plugin marketplace add Hakku-ai/<репозиторий>
+/plugin marketplace add Hakku-ai/ai-year-review
 /plugin install ai-year-review@hakku-year-review
 ```
 Или копией: `cp -R skills/ai-year-review ~/.claude/skills/`.
 
-**Codex:** `codex plugin marketplace add Hakku-ai/<репозиторий>`, перезапустить Codex, в Plugins включить `ai-year-review`. Или копией в `~/.codex/skills/`.
+**Codex:** `codex plugin marketplace add Hakku-ai/ai-year-review`, перезапустить Codex, в Plugins включить `ai-year-review`. Или копией в `~/.codex/skills/`.
 
 **Hermes:** `cp -R skills/ai-year-review ~/.hermes/skills/`.
 
