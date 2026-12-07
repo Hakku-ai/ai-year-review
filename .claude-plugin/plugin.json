@@ -1,0 +1,11 @@
+{
+  "name": "ai-year-review",
+  "description": "Итоги года работы с ИИ-агентами по локальным данным: вертикальный ролик или карточки, с проверкой цитат и приватности",
+  "version": "0.1.0",
+  "author": {
+    "name": "Hakku AI",
+    "email": "hello@hakku.ai"
+  },
+  "license": "Apache-2.0",
+  "keywords": ["skills", "year-review", "video", "hyperframes", "claude-code", "codex", "russian"]
+}

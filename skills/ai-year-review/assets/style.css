@@ -1,0 +1,69 @@
+/* Цвета: чёрно-белая основа, акценты $BLUE / $MAG, градиент $GRAD. Серый #818181 — только линии. */
+@font-face{font-family:Manrope;src:url(assets/Manrope-Variable.ttf);font-weight:200 800}
+@font-face{font-family:Tektur;src:url(assets/Tektur-Regular.ttf);font-weight:400}
+@font-face{font-family:Tektur;src:url(assets/Tektur-Medium.ttf);font-weight:500}
+html,body{margin:0;width:1080px;height:1920px;background:#fff;overflow:hidden}
+#root{position:relative;width:1080px;height:1920px;background:#fff;color:#000;font-family:Manrope}
+.sc{position:absolute;left:0;top:0;width:1080px;height:1920px;background:#fff}
+#hdr{position:absolute;left:0;top:0;width:1080px;height:286px;background:#fff;z-index:9000}
+#wbar{position:absolute;left:0;top:0;width:1080px;height:10px;background:$GRAD;opacity:0}
+.a{position:absolute;box-sizing:border-box}
+/* Tektur — только заглавные: строчная «д» в нём похожа на «g» */
+.kick{font-family:Tektur;font-weight:500;font-size:34px;letter-spacing:.04em;line-height:1.2;text-transform:uppercase}
+.c{text-align:center}
+.title{font-family:Tektur;font-weight:500;font-size:190px;line-height:.98;text-transform:uppercase}
+.name{font-weight:700;font-size:60px}
+.gbar{height:12px;background:$GRAD}
+.hm{font-family:Tektur;font-size:26px;text-align:center;text-transform:uppercase}
+.hb{background:#818181}
+.src{font-weight:500;font-size:26px;line-height:1.3}
+.flow{display:flex;flex-direction:column;gap:44px}
+.blk{position:relative}
+.col{display:flex;flex-direction:column;gap:28px}
+.h{font-weight:800;font-size:64px;line-height:1.12;letter-spacing:-.02em}
+.p{font-weight:500;font-size:42px;line-height:1.3}
+.b{font-weight:700}
+.lab{font-weight:600;font-size:32px;line-height:1.3}
+.small{font-weight:500;font-size:34px;line-height:1.3}
+.q{font-weight:600;line-height:1.24;letter-spacing:-.01em}
+.blk .lab+.q{margin-top:14px}
+.row{display:flex;gap:24px;align-items:flex-start}
+.tm{flex:0 0 230px;font-family:Tektur;font-size:32px;padding-top:6px}
+.q2{font-weight:600;font-size:42px;line-height:1.3}
+.n2{font-weight:500;font-size:38px;line-height:1.3;font-style:italic}
+.hl{text-decoration:underline;text-decoration-color:$MAG;text-decoration-thickness:6px;text-underline-offset:8px}
+.tag{flex:0 0 260px;font-family:Tektur;font-weight:500;font-size:26px;letter-spacing:.04em;padding:8px 0;border:3px solid #000;text-align:center;box-sizing:border-box;text-transform:uppercase}
+.tag.t1{border-color:$BLUE;color:$BLUE}
+.tag.t2{background:#000;color:#fff}
+.evt{font-weight:600;font-size:38px;line-height:1.3}
+.nums{display:flex;gap:48px}
+.nm{flex:1}
+.big{font-family:Tektur;font-weight:500;font-size:130px;line-height:1.1}
+.rb{transform-origin:50% 100%}
+.num{font-family:Tektur;font-size:30px;text-align:center}
+.mon{font-family:Tektur;font-size:28px;text-align:center;text-transform:uppercase}
+.thr,.tr{display:flex;gap:40px}
+.thr{padding-bottom:14px;border-bottom:3px solid #000}
+.tr{padding:18px 0;border-bottom:2px solid #818181}
+.th{font-family:Tektur;font-weight:500;font-size:30px;letter-spacing:.04em;text-transform:uppercase}
+.td{font-weight:600;font-size:38px;line-height:1.25}
+.bad{color:$MAG}
+.fx{display:grid;grid-template-columns:1fr 70px 1fr;align-items:center}
+.cell{font-weight:600;font-size:33px;border:3px solid #000;padding:20px 22px;min-height:96px;line-height:1.2;box-sizing:border-box}
+.cell.fix{border-color:$BLUE}
+.arw{font-family:Tektur;font-size:50px;text-align:center}
+.cause{background:#000;color:#fff;font-weight:800;font-size:44px;line-height:1.2;padding:28px 32px}
+.tags{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.ver{font-family:Tektur;font-weight:500;font-size:46px;border:3px solid #000;padding:18px 0;text-align:center}
+.shot{position:relative;overflow:hidden;border:2px solid #000}
+.shot img{display:block}
+.fr{position:absolute;border:6px solid $MAG;box-sizing:border-box}
+.fr b{position:absolute;left:-6px;top:-50px;background:$MAG;color:#fff;font-family:Tektur;font-size:30px;padding:2px 14px}
+.legs{display:flex;flex-direction:column;gap:12px}
+.leg{position:relative;font-weight:600;font-size:36px;line-height:1.3;padding-left:64px}
+.leg b{position:absolute;left:0;top:2px;background:$MAG;color:#fff;font-family:Tektur;font-size:30px;padding:0 13px}
+.sum{gap:40px}
+.sec .sbar{height:10px;margin-bottom:20px}
+.sec .th{margin-bottom:18px}
+.lst .it{font-weight:600;font-size:36px;line-height:1.3;margin-bottom:14px;padding-left:34px;position:relative}
+.lst .it:before{content:'';position:absolute;left:0;top:22px;width:16px;height:4px;background:#000}
