@@ -7,6 +7,12 @@
 | `claude_history` | `~/.claude/history.jsonl` | строка ввода в Claude Code, включая слэш-команды. Файл может покрывать не весь год |
 | `claude_transcripts` | `~/.claude/projects/*/*.jsonl` | запись пользователя без служебных обёрток, результатов инструментов, sidechain и субагентов |
 | `codex` | `~/.codex/sessions/**/*.jsonl` | `response_item` с ролью user, без субагентов |
+| `gemini`, `qwen` | `~/.gemini/tmp/*/chats/session-*.json(l)`, без чатов — `logs.json`; Qwen Code — то же в `~/.qwen/tmp` | сообщение с `type: user`. Проект в записях не указан |
+| `antigravity` | `~/.gemini/antigravity-cli/history.jsonl` | строка ввода без слэш-команд. Диалоги Antigravity хранит в `.pb` — их скрипт не читает |
+| `opencode` | `~/.local/share/opencode/opencode.db` или старый `storage/` | сообщение user из текстовых частей без `synthetic`, без дочерних сессий |
+| `cursor` | `~/.cursor/projects/*/agent-transcripts/**/*.jsonl` | запись user, текст из `<user_query>`, без субагентов. Времени в записи нет: берётся `<timestamp>` из текста, иначе дата файла — тогда `time_approx: true` |
+| `chatgpt` | `--import conversations.json` из экспорта | сообщение user, кроме скрытых |
+| свой | `--import file.jsonl` | строка `{"source", "time", "text", "project"}`, `source` — имя агента |
 | git | репозитории в `--repos` на глубину 2 | ваши коммиты по адресам `--email`, без merge, дедуп по SHA. `agent_coauthored` — коммиты с Co-Authored-By агента |
 | заметки | `--notes` | .md с датой `YYYY-MM-DD` в имени |
 
@@ -18,4 +24,6 @@
 - Время сообщений — не рабочее время. Не считать часы по промежуткам.
 - Коммиты — не мера сделанного: импорт чужого кода и переносы дают тысячи строк. Строки кода скрипт не считает.
 - Без оценок токенов, денег и «сэкономленного времени»: из локальных файлов их не восстановить честно.
-- Другие агенты (Cursor, Copilot, веб-чаты) скрипт не читает. Их экспорт можно добавить вручную в `prompts.jsonl` в том же формате: `{"source", "time", "project", "text"}`.
+- Форматы меняются с версиями агентов. Проверено на реальных файлах: Claude Code, Codex, Antigravity CLI, OpenCode, Cursor. Gemini CLI, Qwen Code, старый OpenCode и экспорт ChatGPT — по описанию формата и тестовым файлам. Источник показал 0 сообщений, хотя агентом пользовались, — открыть один файл, посмотреть поля, поправить чтение или выгрузить через `--import`.
+- Cursor в окне редактора (не агент) хранит чат в SQLite `state.vscdb`, Copilot и Windsurf — в своих базах. Их скрипт не читает: выгрузить вручную в `.jsonl` и подать через `--import`.
+- `--skip cursor` и т. п. — не читать агента, например рабочий профиль.
